@@ -30,3 +30,8 @@ nav.lang a:hover, a.button:hover { background: var(--sun); }
 a { color: #b4381c; }
 ul { padding-left: 1.2em; }
 footer { margin-top: 40px; font-size: 0.9rem; color: var(--ink-soft); }
+
+.app-head { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+.app-head h2 { margin: 0; }
+.app-icon { width: 96px; height: 96px; border-radius: 22px; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); flex: none; }
+@media (max-width: 420px) { .app-icon { width: 72px; height: 72px; border-radius: 17px; } }
